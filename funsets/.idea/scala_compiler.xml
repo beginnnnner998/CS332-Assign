@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="funsets_7316,funsets_7316.main,funsets_7316.test,progfun-funsets,progfun-funsets.progfun-funsets,progfun-funsets.recitations,progfun-funsets.recitations.main,progfun-funsets.recitations.test" />
+    <profile name="sbt 2" modules="progfun-funsets.main,progfun-funsets.progfun-funsets.main,progfun-funsets.progfun-funsets.test,progfun-funsets.test">
+      <option name="deprecationWarnings" value="true" />
+      <option name="featureWarnings" value="true" />
+    </profile>
+  </component>
+</project>
